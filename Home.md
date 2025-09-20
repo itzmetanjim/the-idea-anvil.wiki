@@ -728,6 +728,14 @@ trident_red
 
 </details>
 
+# Mana
+
+Mana can be max 1000 and 2 mana recharges every tick.
+
+Use `/function the_idea_anvil:subtract_mana {key_1:"100"}` to subtract 100 mana from the executor if it has atleast that amount. Then, the `idea_anvil_subt_success` scoreboard will be 1 if successful (the player had more than or equal to 100 mana and 100 mana was subtracted) and 0 if not (the player had less than 100 mana, no mana was subtracted). 
+
+Use this for items.
+
 # Screenshots
 
 
