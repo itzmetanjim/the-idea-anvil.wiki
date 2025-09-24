@@ -5,6 +5,7 @@
 Welcome to the the-idea-anvil wiki!
 # How to use `the_idea_anvil:custom_item` components
 There are five of them in total. Attaching them to items allows command execution on event.
+## NONE OF THE COMPONENTS EXCEPT `use_cmd` ARE GURANTEED TO WORK BECAUSE OF BUGS
 This can make **almost any datapack item**. The only exception is when you need to add new commands to run every tick. This is almost mitigated because you can still specify `the_idea_anvil:inventory_tick_cmd` which runs every tick in the inventory (NOTE: this does not work well), but when its outside the inventory (dropped) it wont run. So, there are almost no exceptions. Also, you can run multiple commands with `#/` as seperator (but not `##/`), example: `give @s diamond #/say I got a diamond!`
 Cmd component list:
 **`the_idea_anvil:`...**
